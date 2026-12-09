@@ -1,1 +1,4 @@
 1. Einkaufen gehen, 2. Für die Prüfung lernen, 3. SOFT-Uebung machen 4. Sport machen 5. Emails beantworten
+
+Prioritäten
+1. Einkaufen gehen - niedrig, 2. Für die Prüfung lernen - hoch, 3. SOFT-Uebung machen - hoch 4. Sport machen - mittel 5. Emails beantworten - niedrig
