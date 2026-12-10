@@ -1,4 +1,4 @@
-# TodoApp – Eine einfache To-do-Anwendung
+# TodoApp - Neues Layout
 1. Was ist der Unterschied zwischen Working Directory, Staging Area und Repository?
 
 Working Directory: Hier befinden sich die Dateien, an denen man gerade arbeitet.
